@@ -1,0 +1,19 @@
+{
+  "ttsmic.gui.title": "TtsMic — 自动英语语音",
+  "ttsmic.gui.enabled": "机器人语音",
+  "ttsmic.gui.on": "开",
+  "ttsmic.gui.off": "关",
+  "ttsmic.gui.min_interval": "最短间隔: %s 秒",
+  "ttsmic.gui.max_interval": "最长间隔: %s 秒",
+  "ttsmic.gui.rate": "语速: %s",
+  "ttsmic.gui.speak_now": "立刻说一句",
+  "ttsmic.gui.status": "状态",
+  "ttsmic.gui.next": "下一句",
+  "ttsmic.gui.last": "上一句",
+  "ttsmic.gui.engine_off": "引擎未运行（看日志）",
+  "ttsmic.gui.hint": "按键可在 选项 > 控制 > TtsMic 里改",
+  "key.ttsmic.open": "打开设置",
+  "key.ttsmic.toggle": "开关机器人语音",
+  "key.categories.ttsmic.main": "TtsMic",
+  "key.category.ttsmic.main": "TtsMic"
+}

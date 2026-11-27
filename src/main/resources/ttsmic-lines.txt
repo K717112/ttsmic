@@ -1,0 +1,106 @@
+# TtsMic utterance pool - casual spoken English, one per line
+Hey, I am still here, just sorting my chests.
+Yeah, the iron farm is basically done now.
+I think we should expand the base towards the river.
+Give me a second, I am eating something.
+Nice, that worked on the first try.
+Where did I put my pickaxe again?
+I am going to need a lot more sand for this.
+That creeper came out of nowhere.
+Hold on, my inventory is completely full.
+I will take the diamonds, you keep the coal.
+Can someone bring me a bucket of water?
+It is getting dark, I should head back.
+The nether portal is right behind the hill.
+Honestly, that build looks pretty good from here.
+I spent way too long on this roof.
+Do we have a spare bed somewhere?
+I keep forgetting where the storage room is.
+Let me finish this row and then I will help.
+That was a close one, I nearly fell in.
+My sword is almost broken.
+I am mining at level negative fifty eight.
+There is a lot of lava down here, be careful.
+I think the server restarted a minute ago.
+Okay, I am back, sorry about that.
+Wait, is that a village over there?
+I found a cave, do you want to explore it?
+Let me check the map real quick.
+Two stacks of iron should be enough.
+I am going to build a small bridge across.
+Could you light that area up for me?
+I hear zombies underneath us.
+The farm is producing more than we need.
+Honestly I just like the sound of the rain.
+I will trade with the villagers in a bit.
+That is a lot of emeralds.
+Give me a moment, I am reading chat.
+Yeah no worries, take your time.
+I am going to grab some food from the chest.
+We should probably put a fence here.
+This is my third attempt at this design.
+I think I saw a shipwreck earlier.
+Do you want to split the loot?
+I am just wandering around for now.
+Nothing much, just building a wall.
+Let me place these blocks and then we can go.
+Watch out, there is a hole right there.
+That redstone line is not connected yet.
+I will fix it after lunch.
+Somebody left the door open again.
+Nice weather in game today.
+I am going to make a quick trip to the village.
+The minecart track needs more rails.
+Do not worry, I have plenty of torches.
+There is water coming through the ceiling.
+I think we need a bigger storage room.
+Honestly, that is a very good idea.
+Let me know when you are ready to go.
+I am almost done with this section.
+Where is the nearest end portal again?
+That sounds fair to me.
+I will bring the boat around.
+Just a moment, I am crafting something.
+Two more blocks and this is finished.
+Hey, can you hear me okay?
+Yeah, loud and clear.
+I am going to be afk for a minute.
+Still here, just thinking about the layout.
+I think that is enough for today.
+Let me try a different approach.
+That zombie is stuck behind the fence.
+I am going to plant some wheat over here.
+The animals keep escaping somehow.
+We need to fix that gate.
+Nice, the sun is coming up.
+I am going to sleep, good night.
+Where did everyone go?
+I will wait at the spawn point.
+The coordinates are in chat if you need them.
+That was a really long walk.
+I am going to organize the chests later.
+Somebody took my iron again.
+Just tell me what you need and I will craft it.
+I am running low on coal actually.
+There is a lot of gravel in this cave.
+I think we should build a proper road.
+Let me finish this before it rains.
+That looks a bit too high to me.
+I am going to test the farm quickly.
+It works, but it is kind of slow.
+We can improve that later.
+Anyway, what are you working on?
+I am just cleaning up the area.
+Let me know if you need help with anything.
+I think I am going to explore the ocean.
+The boat is faster than walking, honestly.
+I will be back in five minutes.
+That is a nice looking house.
+Thanks, I copied the design from somewhere.
+I need to find a swamp for slime.
+Do you have any spare glass?
+I am going to make a small greenhouse.
+The pumpkins finally grew.
+I will leave some in the chest for you.
+Alright, I am heading out now.
+Catch you later.

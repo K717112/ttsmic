@@ -1,0 +1,19 @@
+{
+  "ttsmic.gui.title": "TtsMic — auto English voice",
+  "ttsmic.gui.enabled": "Robot voice",
+  "ttsmic.gui.on": "ON",
+  "ttsmic.gui.off": "OFF",
+  "ttsmic.gui.min_interval": "Shortest gap: %ss",
+  "ttsmic.gui.max_interval": "Longest gap: %ss",
+  "ttsmic.gui.rate": "TTS speed: %s",
+  "ttsmic.gui.speak_now": "Speak one line now",
+  "ttsmic.gui.status": "Status",
+  "ttsmic.gui.next": "Next utterance",
+  "ttsmic.gui.last": "Last line",
+  "ttsmic.gui.engine_off": "Engine not running (check the log)",
+  "ttsmic.gui.hint": "Rebind keys in Options > Controls > TtsMic",
+  "key.ttsmic.open": "Open settings",
+  "key.ttsmic.toggle": "Toggle robot voice",
+  "key.categories.ttsmic.main": "TtsMic",
+  "key.category.ttsmic.main": "TtsMic"
+}

@@ -1,0 +1,13 @@
+# Build output
+build/
+*.class
+
+# Packaged jars: attached to GitHub Releases, not committed
+*.jar
+
+# Local scratch
+*.log
+run*.out
+cmpA/
+cmpB/
+build.cp

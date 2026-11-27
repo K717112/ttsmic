@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ts.ttsmic.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "MicThreadMixin",
+    "MicrophoneProcessorMixin",
+    "MinecraftMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

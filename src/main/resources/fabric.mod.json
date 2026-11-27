@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "ttsmic",
+  "version": "1.1.4",
+  "name": "TtsMic",
+  "description": "Feeds randomized synthesized English speech into Simple Voice Chat, so a server that checks voice activity keeps seeing you speak.",
+  "authors": [
+    "YG"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ts.ttsmic.TtsMicMod"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "ttsmic.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "26.1.x",
+    "java": ">=25",
+    "voicechat": "*"
+  }
+}
